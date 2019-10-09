@@ -1,9 +1,8 @@
-# Welcome to the goshortcute wiki!
 ## Usage & Example
 ### StringSliceContains
 Checking string value is available on slice (commonly in php we call it as in_array function)
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Show code example</summary>
   
 ```
 package main
@@ -21,4 +20,5 @@ func main() {
 }
 ```
 </details>
-[goplayground](https://play.golang.org/p/hTKbz1Yp6zp)
+
+[go playground](https://play.golang.org/p/hTKbz1Yp6zp)
