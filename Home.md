@@ -1,7 +1,10 @@
 # Welcome to the goshortcute wiki!
 ## Usage & Example
-### goshortcute.StringSliceContains
-Checking value is available on slice (commonly in php we call it as in_array function)
+### StringSliceContains
+Checking string value is available on slice (commonly in php we call it as in_array function)
+<details>
+  <summary>Click to expand!</summary>
+  
 ```
 package main
 
@@ -17,4 +20,5 @@ func main() {
 	fmt.Print(output)
 }
 ```
+</details>
 [goplayground](https://play.golang.org/p/hTKbz1Yp6zp)
