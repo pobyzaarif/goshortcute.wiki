@@ -1,4 +1,3 @@
-## Usage & Example
 ### StringSliceContains
 Check whether string slice contains a certain string value in Go (commonly in php we call this as in_array function)
 <details>
